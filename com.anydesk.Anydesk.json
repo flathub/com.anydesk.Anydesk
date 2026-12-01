@@ -115,7 +115,7 @@
                     ],
                     "x-checker-data": {
                         "type": "html",
-                        "url": "https://download.anydesk.com/linux/",
+                        "url": "https://download.anydesk.com/linux/index.html",
                         "pattern": "(\\./anydesk-([0-9.]+)-amd64.tar.gz)"
                     }
                 },
@@ -130,7 +130,7 @@
                     ],
                     "x-checker-data": {
                         "type": "html",
-                        "url": "https://download.anydesk.com/rpi/",
+                        "url": "https://download.anydesk.com/rpi/index.html",
                         "pattern": "(\\./anydesk-([0-9.]+)-arm64.tar.gz)"
                     }
                 }

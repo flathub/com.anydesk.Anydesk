@@ -3,7 +3,7 @@
   <id>com.anydesk.Anydesk.desktop</id>
 
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://anydesk.com/en/terms</project_license>
 
   <name>AnyDesk</name>
   <summary>Connect to a computer remotely</summary>

@@ -49,11 +49,31 @@
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 3682,
-                        "url-template": "https://gitlab.freedesktop.org/polkit/polkit/-/archive/$version/polkit-$version.tar.gz"
+                        "url-template": "https://github.com/polkit-org/polkit/archive/refs/tags/$version.tar.gz"
                     },
                     "type": "archive",
-                    "url": "https://gitlab.freedesktop.org/polkit/polkit/-/archive/124/polkit-124.tar.gz",
-                    "sha256": "72457d96a0538fd03a3ca96a6bf9b7faf82184d4d67c793eb759168e4fd49e20"
+                    "url": "https://github.com/polkit-org/polkit/archive/refs/tags/128.tar.gz",
+                    "sha256": "6edb06bf1448e49e428f9597a97af6a05d62146dd0b58f86eeaebcee3f5ecfaa"
+                }
+            ]
+        },
+        {
+            "name": "libevdev",
+            "buildsystem": "meson",
+            "config-opts": [
+                "-Dtests=disabled",
+                "-Ddocumentation=disabled"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://www.freedesktop.org/software/libevdev/libevdev-1.14.0.tar.xz",
+                    "sha256": "5a0966c7110648665983848bad696c7acba614a2160d2865d535397101007332",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 20540,
+                        "url-template": "https://www.freedesktop.org/software/libevdev/libevdev-$version.tar.xz"
+                    }
                 }
             ]
         },
@@ -107,30 +127,30 @@
                 {
                     "type": "extra-data",
                     "filename": "anydesk.tar.gz",
-                    "url": "https://download.anydesk.com/linux/anydesk-8.0.4-amd64.tar.gz",
-                    "sha256": "7e0dec2dcbac86ee730efb016a41cb3ff151aa1bdab880b1f3aae5a4ae18916f",
-                    "size": 16120447,
+                    "url": "https://download.anydesk.com/linux/anydesk-8.1.1-amd64.tar.gz",
+                    "sha256": "7d8b9c5ee3464657fdf5a5c92bb3d7b1b455364b68b8bbc2a50fbaee19b112c1",
+                    "size": 16838015,
                     "only-arches": [
                         "x86_64"
                     ],
                     "x-checker-data": {
                         "type": "html",
-                        "url": "https://download.anydesk.com/linux/",
+                        "url": "https://download.anydesk.com/linux/index.html",
                         "pattern": "(\\./anydesk-([0-9.]+)-amd64.tar.gz)"
                     }
                 },
                 {
                     "type": "extra-data",
                     "filename": "anydesk.tar.gz",
-                    "url": "https://download.anydesk.com/rpi/anydesk-8.0.4-arm64.tar.gz",
-                    "sha256": "4c557555074522519821fe2262d030e3671591a896bec7427128dd4bfaae817d",
-                    "size": 16066317,
+                    "url": "https://download.anydesk.com/rpi/anydesk-8.1.1-arm64.tar.gz",
+                    "sha256": "f6dfb49c3c5c94bf118c230ede31524a5c91890be3a182aaaa00d5ad06a73cdf",
+                    "size": 17067869,
                     "only-arches": [
                         "aarch64"
                     ],
                     "x-checker-data": {
                         "type": "html",
-                        "url": "https://download.anydesk.com/rpi/",
+                        "url": "https://download.anydesk.com/rpi/index.html",
                         "pattern": "(\\./anydesk-([0-9.]+)-arm64.tar.gz)"
                     }
                 }
